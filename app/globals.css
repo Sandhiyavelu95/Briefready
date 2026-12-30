@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-ink: #17263a;
+  --color-soft: #4a5b6e;
+  --color-line: #cfd9e4;
+  --color-paper: #f5f8fb;
+  --color-navy: #12355b;
+  --color-sky: #e4edf7;
+  --color-ok: #17633a;
+  --color-ok-bg: #d8f0e0;
+  --color-un: #7a4700;
+  --color-un-bg: #fde8c0;
+  --color-mi: #9a1f18;
+  --color-mi-bg: #fadbd8;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid #2c6cb0;
+  outline-offset: 2px;
+}
+
+textarea.grow-text {
+  field-sizing: content;
+  resize: none;
+}
